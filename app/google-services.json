@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "351981581496",
+    "firebase_url": "https://pemobfb363-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pemobfb363",
+    "storage_bucket": "pemobfb363.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351981581496:android:94d5151ea9f32a0e0e704d",
+        "android_client_info": {
+          "package_name": "com.annachan.firebasedb_363"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGi4ZbtWvwdp9BAuPG_bCYozfgXF50kiQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
